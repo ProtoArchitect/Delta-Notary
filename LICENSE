@@ -1,0 +1,18 @@
+Public Verification & Integrity Notice (Delta-Notary)
+
+1. Public Hash Ledger (ledger/hashes.log):
+   Dedicated to the public domain (CC0 1.0 Universal) for unrestricted
+   independent verification, timestamp auditing, and archival.
+
+2. Verification Tooling & Documentation (scripts/, docs/):
+   MIT License — Copyright (c) 2026 Mikhail Kostan (ProtoArchitect / Auriglyph)
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of the verification scripts and documentation in this repository to use,
+   copy, modify, and distribute them for audit and verification purposes,
+   subject to including this notice.
+
+3. Proprietary Exclusion:
+   This repository contains zero proprietary trading algorithms, weights, or
+   source code. The underlying Project Delta engine (MF DNC, MSD, L2 TEG, CAS)
+   and private execution logs remain strictly proprietary and confidential.

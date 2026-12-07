@@ -1,0 +1,2 @@
+# Delta-Notary Append-Only 4H Commitment Ledger
+# Format: <UTC_TIMESTAMP> | <SNAPSHOT_SHA256> | <CAS_MERKLE_ROOT> | <EXCHANGE_DATA_SHA256>
